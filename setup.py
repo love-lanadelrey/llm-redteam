@@ -1,0 +1,37 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="llm-redteam",
+    version="0.1.0",
+    author="Your Name",
+    description="LLM Red Teaming Automation Tool for AI Security Testing",
+    long_description=open("README.md", encoding="utf-8").read(),
+    long_description_content_type="text/markdown",
+    packages=find_packages(),
+    python_requires=">=3.9",
+    install_requires=[
+        "transformers>=4.35.0",
+        "torch>=2.0.0",
+        "gradio>=4.0.0",
+        "openai>=1.0.0",
+        "anthropic>=0.18.0",
+        "datasets>=2.14.0",
+        "accelerate>=0.24.0",
+        "scikit-learn>=1.3.0",
+        "numpy>=1.24.0",
+        "pandas>=2.0.0",
+        "rich>=13.0.0",
+        "pydantic>=2.0.0",
+        "httpx>=0.24.0",
+    ],
+    classifiers=[
+        "Development Status :: 3 - Alpha",
+        "Intended Audience :: Developers",
+        "License :: OSI Approved :: MIT License",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Topic :: Security",
+    ],
+)
